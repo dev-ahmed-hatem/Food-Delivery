@@ -73,3 +73,5 @@ app.*.map.json
 /lib/views/ext/
 /lib/views/ecommerce/
 /lib2/
+config.bat
+node_modules
