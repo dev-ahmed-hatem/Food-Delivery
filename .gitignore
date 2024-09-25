@@ -48,3 +48,5 @@ app.*.map.json
 /lib/views/ext/
 /pubspec.lock
 /test/
+config.bat
+node_modules
